@@ -1,0 +1,109 @@
+================================================================================
+✅ GITSHEK MCP SETUP COMPLETE
+================================================================================
+
+Your GitShek CLI is now integrated with Claude Desktop via the Model Context Protocol (MCP).
+
+WHAT'S BEEN DONE:
+================================================================================
+✅ MCP Server Created       - internal/adapter/mcp/server.go
+✅ MCP Command Added        - gitshek mcp-server
+✅ Dependencies Added       - github.com/mark3labs/mcp-go v0.5.0
+✅ Claude Config Created    - %APPDATA%\Claude\claude_desktop_config.json
+✅ GitShek Added to PATH    - C:\Users\Abhishek Pandey\Documents\gitshek
+✅ Binary Rebuilt           - gitshek.exe with MCP support
+
+YOUR PROFILES:
+================================================================================
+✅ personal (Active)
+   Email: pandeyabhishek1518@gmail.com
+   SSH Key: C:\Users\Abhishek Pandey\.ssh\test-key
+
+  work
+   Email: work@company.com
+   SSH Key: C:\Users\Abhishek Pandey\.ssh\work-key
+
+QUICK START:
+================================================================================
+
+Option 1: Run Helper Script
+  cd C:\Users\Abhishek Pandey\Documents\gitshek
+  .\start-claude.ps1
+
+Option 2: Manual Steps
+  1. Close Claude completely
+  2. Open Claude from Windows Start Menu
+  3. Ask: "Show me my GitShek profiles"
+
+AVAILABLE TOOLS IN CLAUDE:
+================================================================================
+- gitshek-profile-list      List all your profiles
+- gitshek-profile-use       Switch to a profile
+- gitshek-profile-add       Create a new profile
+- gitshek-keygen            Generate SSH key
+- gitshek-login             Authenticate with GitHub
+- gitshek-key-upload        Upload SSH key to GitHub
+- gitshek-key-verify        List SSH keys on GitHub
+- gitshek-repos-list        List GitHub repositories
+
+TEST IT:
+================================================================================
+Once Claude is open, try asking:
+
+"Show me my GitShek profiles"
+"Switch me to the work profile"
+"List my GitHub repositories"
+"Generate a new SSH key named 'laptop'"
+
+TROUBLESHOOTING:
+================================================================================
+
+❌ Claude doesn't show GitShek tools?
+   → Close Claude completely (not just minimize)
+   → Wait 5 seconds
+   → Reopen Claude
+   → Config loads on startup
+
+❌ "gitshek command not found"?
+   → Your computer needs a restart for PATH changes to take effect
+   → Or use full path: C:\Users\Abhishek Pandey\Documents\gitshek\gitshek.exe
+
+❌ Still having issues?
+   → Check config: %APPDATA%\Claude\claude_desktop_config.json
+   → Verify it has the gitshek server configuration
+   → Open PowerShell and test: gitshek profile-list
+
+FILES:
+================================================================================
+- CLAUDE_MCP_TEST.md        Detailed testing guide
+- start-claude.ps1          Helper script to start Claude
+- internal/adapter/mcp/     MCP server implementation
+- cmd/mcp_server.go         MCP command
+
+CONFIG FILE:
+================================================================================
+Location: C:\Users\Abhishek Pandey\AppData\Roaming\Claude\claude_desktop_config.json
+
+Content:
+{
+    "mcpServers": {
+        "gitshek": {
+            "command": "gitshek",
+            "args": ["mcp-server"]
+        }
+    }
+}
+
+NEXT STEPS:
+================================================================================
+1. Open Claude Desktop
+2. Wait for it to fully load (30 seconds)
+3. Create a new conversation
+4. Ask: "Show me my GitShek profiles"
+5. Claude will use the MCP tools to respond!
+
+Enjoy! 🚀
+
+================================================================================
+Questions? Check CLAUDE_MCP_TEST.md for detailed troubleshooting
+================================================================================
